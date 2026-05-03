@@ -1,0 +1,100 @@
+---
+import Layout from "../layout/layout.astro";
+---
+
+<Layout title="Contaluz | Contacto" activeNav="contact">
+	<section class="mx-auto grid w-full max-w-7xl gap-8 px-4 py-12 sm:px-8 lg:grid-cols-2 lg:items-center">
+		<div class="space-y-4">
+			<h1 class="font-heading text-4xl font-bold leading-tight text-primary sm:text-5xl">Asesoría Profesional a su Alcance</h1>
+			<p class="max-w-xl text-sm text-slate-600 sm:text-base">
+				Estamos listos para transformar la gestión financiera de su empresa. Contáctenos para agendar una sesión estratégica personalizada.
+			</p>
+		</div>
+		<div
+			class="min-h-[240px] rounded-md"
+			style="background-image:url('https://images.unsplash.com/photo-1527576539890-dfa815648363?auto=format&fit=crop&w=900&q=80'); background-size:cover; background-position:center;"
+		></div>
+	</section>
+
+	<section class="bg-surface py-12">
+		<div class="mx-auto grid w-full max-w-7xl gap-5 px-4 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
+			<form class="space-y-6 rounded-md border border-[#D3DAE5] bg-[#F7F9FC] p-6 shadow-[0_12px_30px_rgba(0,26,82,0.08)] sm:p-8">
+				<h2 class="font-heading text-3xl font-semibold text-primary">Envíenos un Mensaje</h2>
+				<div class="space-y-5">
+					<div class="grid gap-5 sm:grid-cols-2">
+						<label class="space-y-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+							<span class="block text-xs font-bold tracking-[0.14em]"> Nombre completo</span>
+							<input
+								type="text"
+								class="w-full border border-[#CDD5E2] bg-[#EEF2F7] px-3 py-3 text-sm text-slate-700 placeholder:text-slate-400 focus:border-primary focus:outline-none"
+								placeholder="Juan Pérez"
+							/>
+						</label>
+						<label class="space-y-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+							<span class="block text-xs font-bold tracking-[0.14em]">Correo electrónico</span>
+							<input
+								type="email"
+								class="w-full border border-[#CDD5E2] bg-[#EEF2F7] px-3 py-3 text-sm text-slate-700 placeholder:text-slate-400 focus:border-primary focus:outline-none"
+								placeholder="juan@empresa.com"
+							/>
+						</label>
+					</div>
+					<label class="space-y-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 mb-5 block">
+						<span class="block text-xs font-bold tracking-[0.14em]">Teléfono de contacto</span>
+						<input
+							type="tel"
+							class="w-full border border-[#CDD5E2] bg-[#EEF2F7] px-3 py-3 text-sm text-slate-700 placeholder:text-slate-400 focus:border-primary focus:outline-none"
+							placeholder="+57 300 000 0000"
+						/>
+					</label>
+					<label class="space-y-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+						<span class="block text-xs font-bold tracking-[0.14em]">Asunto o mensaje</span>
+						<textarea
+							rows="5"
+							class="w-full border border-[#CDD5E2] bg-[#EEF2F7] px-3 py-3 text-sm text-slate-700 placeholder:text-slate-400 focus:border-primary focus:outline-none"
+							placeholder="Describa brevemente su requerimiento financiero..."
+						></textarea>
+					</label>
+				</div>
+				<label class="flex items-start gap-3 text-xs leading-6 text-slate-600">
+					<input type="checkbox" class="mt-0.5 border-slate-300 bg-white" />
+					<span>He leído y acepto la Política de Privacidad y el tratamiento de mis datos personales según la normativa vigente.</span>
+				</label>
+				<button
+					type="button"
+					class="mt-1 w-full rounded-md bg-[#001F5C] px-5 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-white shadow-[0_8px_20px_rgba(0,31,92,0.35)] transition hover:bg-[#001849]"
+				>
+					Enviar solicitud
+				</button>
+			</form>
+
+			<div class="space-y-4">
+				<aside class="space-y-4 rounded-md bg-[#001F5C] p-5 text-white sm:p-6">
+					<h2 class="font-heading text-3xl font-semibold">Información Directa</h2>
+					<div class="space-y-3 text-sm">
+						<p><span class="block text-[10px] uppercase tracking-[0.14em] text-slate-300">Llámenos</span> +57 (601) 456-7890</p>
+						<p><span class="block text-[10px] uppercase tracking-[0.14em] text-slate-300">Correo</span> contacto@garcia-cpa.co</p>
+						<p><span class="block text-[10px] uppercase tracking-[0.14em] text-slate-300">Horario</span> Lun - Vie 8:00 AM - 6:00 PM</p>
+					</div>
+					<a
+						href="https://wa.me/573004837614"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="inline-flex w-full items-center justify-center rounded-md bg-[#E7C84A] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#001B4F] shadow-sm transition hover:bg-[#e0bd34]"
+					>
+						WhatsApp directo
+					</a>
+				</aside>
+			</div>
+		</div>
+	</section>
+
+	<section class="border-y border-slate-200 bg-[#EDF1F6] py-12">
+		<div class="mx-auto w-full max-w-4xl px-4 text-center sm:px-6">
+			<p class="text-[16px] font-semibold uppercase tracking-[0.22em] text-slate-500">Ética y transparencia</p>
+			<h2 class="mt-3 font-heading text-3xl font-semibold text-primary">
+				Su información financiera es tratada bajo los más altos estándares de confidencialidad y secreto profesional.
+			</h2>
+		</div>
+	</section>
+</Layout>
